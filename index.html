@@ -1,0 +1,1552 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Cumpleaños, Mi Amor ✨🌹</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Great Vibes, Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            burgundy: {
+              950: '#12050a',
+              900: '#1d0710',
+              800: '#2b0916',
+              700: '#420e22',
+            },
+            champagne: {
+              200: '#faeccb',
+              300: '#f3d08a',
+              400: '#e5b860',
+              500: '#c9963b',
+            },
+            rosepetal: {
+              300: '#ffb3c1',
+              400: '#ff8fa3',
+              500: '#ff4d79',
+              600: '#d92654',
+            },
+          },
+          fontFamily: {
+            script: ['"Great Vibes"', 'cursive'],
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --burgundy-deep: #12050a;
+      --wine-rich: #2b0916;
+      --champagne: #f3d08a;
+      --rose-crimson: #ff4d79;
+      --rose-coral: #ff8fa3;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      background: radial-gradient(circle at 20% 15%, #2b0916 0%, #19060e 45%, #12050a 100%);
+      color: #fdf6f8;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Fondo de lienzo de pétalos, luciérnagas y fuegos artificiales */
+    #magic-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Cristal esmerilado de lujo */
+    .velvet-glass {
+      background: linear-gradient(145deg, rgba(43, 9, 22, 0.72), rgba(18, 5, 10, 0.85));
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(243, 208, 138, 0.28);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .gold-border-glow {
+      box-shadow: 0 0 25px rgba(243, 208, 138, 0.18), 0 0 60px rgba(255, 77, 121, 0.12);
+    }
+
+    .text-gold-gradient {
+      background: linear-gradient(135deg, #fff3d6 0%, #f3d08a 45%, #d69e3e 80%, #fae7be 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Animaciones suaves */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-10px) rotate(1.5deg); }
+    }
+
+    @keyframes pulseSeal {
+      0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(243, 208, 138, 0.6); }
+      50% { transform: scale(1.06); box-shadow: 0 0 28px 8px rgba(243, 208, 138, 0.25); }
+    }
+
+    @keyframes spinVinyl {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes flickerFlame {
+      0%, 100% { transform: scale(1) rotate(-2deg); opacity: 0.96; }
+      25% { transform: scale(1.08, 0.95) rotate(2deg); opacity: 1; }
+      50% { transform: scale(0.95, 1.08) rotate(-1deg); opacity: 0.9; }
+      75% { transform: scale(1.05, 0.98) rotate(1.5deg); opacity: 1; }
+    }
+
+    @keyframes smokeRise {
+      0% { opacity: 0.75; transform: translateY(0) scale(0.8); }
+      100% { opacity: 0; transform: translateY(-48px) scale(2.2); }
+    }
+
+    @keyframes bloomRose {
+      0% { transform: scale(0.85) rotate(-6deg); }
+      50% { transform: scale(1.04) rotate(2deg); }
+      100% { transform: scale(1) rotate(0deg); }
+    }
+
+    .animate-float {
+      animation: floatSlow 5.5s ease-in-out infinite;
+    }
+
+    .seal-pulse {
+      animation: pulseSeal 2.6s infinite ease-in-out;
+    }
+
+    .vinyl-spin {
+      animation: spinVinyl 6s linear infinite;
+    }
+
+    .vinyl-paused {
+      animation-play-state: paused;
+    }
+
+    .flame-anim {
+      transform-origin: center bottom;
+      animation: flickerFlame 1.1s infinite ease-in-out;
+    }
+
+    .smoke-anim {
+      animation: smokeRise 2.2s ease-out forwards;
+    }
+
+    /* Sobre de Apertura */
+    #intro-overlay {
+      transition: opacity 1.1s cubic-bezier(0.22, 1, 0.36, 1), transform 1.1s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .envelope-flap {
+      transform-origin: top center;
+      transition: transform 0.9s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .envelope-opened .envelope-flap {
+      transform: rotateX(180deg);
+    }
+
+    /* Polaroid 3D Tilt */
+    .polaroid-card {
+      background: linear-gradient(180deg, #fffdf9 0%, #f7efe6 100%);
+      color: #2b0916;
+      border: 2px solid rgba(243, 208, 138, 0.7);
+      box-shadow: 0 22px 45px rgba(0, 0, 0, 0.6), 0 0 20px rgba(243, 208, 138, 0.15);
+      transition: transform 0.25s ease-out, box-shadow 0.3s ease;
+      transform-style: preserve-3d;
+    }
+
+    .polaroid-card:hover {
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.75), 0 0 32px rgba(255, 77, 121, 0.35);
+      z-index: 15;
+    }
+
+    /* Scrollbar elegante */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #12050a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #f3d08a, #ff4d79);
+      border-radius: 9999px;
+    }
+
+    /* Aparición al hacer scroll */
+    .reveal-section {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.9s ease-out, transform 0.9s ease-out;
+    }
+    .reveal-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="selection:bg-rosepetal-500 selection:text-white">
+
+  <!-- Lienzo de fondo: lluvia de pétalos 3D, luciérnagas doradas, destellos al mover el cursor y fuegos artificiales -->
+  <canvas id="magic-canvas"></canvas>
+
+  <!-- Notificación elegante (Toast) sin usar alert() -->
+  <div id="toast-container" class="fixed top-5 left-1/2 -translate-x-1/2 z-[100] pointer-events-none flex flex-col items-center gap-2 w-[92%] max-w-md"></div>
+
+  <!-- ===================================================================== -->
+  <!-- 1. PANTALLA DE APERTURA INTERACTIVA: SOBRE LACRADO CON ROSA           -->
+  <!-- ===================================================================== -->
+  <div id="intro-overlay" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#12050a]/95 backdrop-blur-xl">
+    <div class="relative w-full max-w-lg text-center">
+      <!-- Brillo ambiental detrás del sobre -->
+      <div class="absolute -inset-6 rounded-full bg-gradient-to-tr from-rosepetal-500/20 via-champagne-300/15 to-burgundy-700/20 blur-3xl pointer-events-none"></div>
+
+      <p class="font-serif italic text-champagne-300/90 text-sm sm:text-base tracking-widest uppercase mb-4">
+        Una noche mágica creada solo para ti
+      </p>
+
+      <!-- Sobre de Terciopelo -->
+      <div id="velvet-envelope" onclick="openSurpriseEnvelope()" role="button" tabindex="0" aria-label="Abrir sorpresa de cumpleaños"
+        class="relative mx-auto w-full max-w-md rounded-3xl cursor-pointer select-none group transition-transform duration-500 hover:scale-[1.02]">
+        
+        <div class="relative overflow-hidden rounded-3xl border-2 border-champagne-300/50 bg-gradient-to-br from-[#3b0c1e] via-[#260713] to-[#16040b] p-7 sm:p-10 shadow-[0_30px_80px_rgba(0,0,0,0.85)]">
+          
+          <!-- Solapa triangular decorativa superior -->
+          <div class="envelope-flap absolute top-0 left-0 right-0 h-32 bg-gradient-to-b from-[#4f1129] to-[#2c0917] border-b border-champagne-300/30"
+               style="clip-path: polygon(0 0, 100% 0, 50% 100%);"></div>
+
+          <!-- Filigrana de esquinas doradas -->
+          <div class="absolute top-3 left-3 w-8 h-8 border-t-2 border-l-2 border-champagne-300/50 rounded-tl-xl"></div>
+          <div class="absolute top-3 right-3 w-8 h-8 border-t-2 border-r-2 border-champagne-300/50 rounded-tr-xl"></div>
+          <div class="absolute bottom-3 left-3 w-8 h-8 border-b-2 border-l-2 border-champagne-300/50 rounded-bl-xl"></div>
+          <div class="absolute bottom-3 right-3 w-8 h-8 border-b-2 border-r-2 border-champagne-300/50 rounded-br-xl"></div>
+
+          <!-- Sello de Lacre Dorado con Rosa SVG Animada -->
+          <div class="relative z-10 mt-10 mb-6 flex justify-center">
+            <div class="seal-pulse w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-gradient-to-br from-[#fce5b0] via-[#e3b154] to-[#a9741e] p-1.5 shadow-2xl flex items-center justify-center">
+              <div class="w-full h-full rounded-full border-2 border-[#7a4f0c]/50 bg-gradient-to-tr from-[#c99232] via-[#f5d38c] to-[#ffe9ba] flex items-center justify-center">
+                <!-- Rosa detallada en SVG -->
+                <svg class="w-16 h-16 sm:w-20 sm:h-20 drop-shadow-md transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6" viewBox="0 0 120 120" fill="none">
+                  <!-- Hojas -->
+                  <path d="M35 84C20 80 16 66 28 58C38 64 42 74 35 84Z" fill="#2d5a3c"/>
+                  <path d="M85 84C100 80 104 66 92 58C82 64 78 74 85 84Z" fill="#23472f"/>
+                  <!-- Pétalos exteriores -->
+                  <path d="M60 22C38 22 25 40 30 62C34 80 48 90 60 90C72 90 86 80 90 62C95 40 82 22 60 22Z" fill="#9e1134"/>
+                  <path d="M33 44C24 55 29 76 47 84C40 70 41 53 50 42C44 40 37 41 33 44Z" fill="#c9184a"/>
+                  <path d="M87 44C96 55 91 76 73 84C80 70 79 53 70 42C76 40 83 41 87 44Z" fill="#b51440"/>
+                  <!-- Pétalos medios -->
+                  <path d="M60 28C45 28 37 42 42 58C46 70 55 75 60 75C65 75 74 70 78 58C83 42 75 28 60 28Z" fill="#ff4d79"/>
+                  <path d="M44 46C42 60 51 71 63 72C55 63 53 50 58 39C51 39 46 42 44 46Z" fill="#ff7597"/>
+                  <!-- Centro en espiral -->
+                  <path d="M60 35C52 35 48 43 52 51C55 57 65 57 68 51C72 43 68 35 60 35Z" fill="#ff8fa3"/>
+                  <path d="M60 40C56 40 54 45 57 48C60 51 64 48 63 44C62 41 61 40 60 40Z" fill="#800926"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <h1 class="font-script text-4xl sm:text-5xl text-gold-gradient mb-2 drop-shadow">
+            Para el amor de mi vida ✨
+          </h1>
+          <p class="font-serif italic text-rosepetal-300 text-base sm:text-lg mb-6">
+            Tengo un regalo especial guardado aquí dentro...
+          </p>
+
+          <span class="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-gradient-to-r from-rosepetal-600 via-rosepetal-500 to-champagne-500 text-white font-semibold text-sm sm:text-base shadow-lg shadow-rosepetal-500/30 group-hover:shadow-rosepetal-500/60 transition-all">
+            <span>🌹 Toca para abrir tu sorpresa</span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CONTENIDO PRINCIPAL DE LA EXPERIENCIA                                 -->
+  <!-- ===================================================================== -->
+  <main id="main-experience" class="relative z-10 opacity-0 transition-opacity duration-1000">
+
+    <!-- Barra Superior Flotante Minimalista -->
+    <header class="sticky top-0 z-30 backdrop-blur-md bg-[#12050a]/65 border-b border-champagne-300/15">
+      <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+        <a href="#inicio" class="flex items-center gap-2 group">
+          <span class="text-xl">🌹</span>
+          <span class="font-script text-2xl sm:text-3xl text-gold-gradient">Feliz Cumpleaños</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 text-sm text-champagne-200/85">
+          <a href="#rosas" class="hover:text-rosepetal-400 transition">Ramo de Rosas</a>
+          <a href="#recuerdos" class="hover:text-rosepetal-400 transition">Nuestros Recuerdos</a>
+          <a href="#carta" class="hover:text-rosepetal-400 transition">Carta para Ti</a>
+          <a href="#pastel" class="hover:text-rosepetal-400 transition">Pide un Deseo</a>
+        </nav>
+
+        <div class="flex items-center gap-2">
+          <button onclick="document.getElementById('extra-photo-input').click()"
+            class="px-3.5 py-2 rounded-full text-xs sm:text-sm font-medium bg-champagne-300/15 hover:bg-champagne-300/25 text-champagne-200 border border-champagne-300/40 transition flex items-center gap-1.5">
+            <span>📸</span>
+            <span>+ Agregar más recuerdos</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- =================================================================== -->
+    <!-- HERO ROMÁNTICO: NOCHE DE ROSAS Y ESTRELLAS                          -->
+    <!-- =================================================================== -->
+    <section id="inicio" class="relative min-h-[88vh] flex items-center justify-center px-4 py-16 sm:py-24 text-center">
+      <div class="max-w-4xl mx-auto">
+        <!-- Ramo Central SVG Floreciente -->
+        <div class="animate-float mx-auto mb-6 w-36 h-36 sm:w-44 sm:h-44 flex items-center justify-center">
+          <svg viewBox="0 0 200 200" class="w-full h-full drop-shadow-[0_12px_25px_rgba(255,77,121,0.45)]">
+            <defs>
+              <radialGradient id="roseGrad1" cx="40%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#ff9eb5"/>
+                <stop offset="45%" stop-color="#ff3366"/>
+                <stop offset="100%" stop-color="#7a0924"/>
+              </radialGradient>
+              <radialGradient id="roseGrad2" cx="40%" cy="35%" r="65%">
+                <stop offset="0%" stop-color="#ffd1dc"/>
+                <stop offset="50%" stop-color="#e62e5c"/>
+                <stop offset="100%" stop-color="#61061b"/>
+              </radialGradient>
+              <linearGradient id="goldLeaf" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#fae5b0"/>
+                <stop offset="100%" stop-color="#b88328"/>
+              </linearGradient>
+            </defs>
+            <!-- Tallos y hojas -->
+            <path d="M100 115 Q96 155 88 188" stroke="#2d6a4f" stroke-width="5" stroke-linecap="round" fill="none"/>
+            <path d="M72 125 Q86 155 96 188" stroke="#1b4332" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <path d="M128 125 Q114 155 104 188" stroke="#1b4332" stroke-width="4" stroke-linecap="round" fill="none"/>
+            <path d="M88 148 C62 138 52 152 68 164 C78 168 86 158 88 148Z" fill="#2d6a4f"/>
+            <path d="M112 145 C138 135 148 149 132 161 C122 165 114 155 112 145Z" fill="#40916c"/>
+            <!-- Hojas doradas de lujo -->
+            <path d="M62 105 C42 92 38 112 56 120 Z" fill="url(#goldLeaf)" opacity="0.85"/>
+            <path d="M138 105 C158 92 162 112 144 120 Z" fill="url(#goldLeaf)" opacity="0.85"/>
+            <!-- Rosa izquierda -->
+            <g transform="translate(64, 98) rotate(-18)">
+              <circle r="26" fill="url(#roseGrad2)"/>
+              <path d="M-16 -6 C-8 -20, 12 -20, 16 -6 C20 8, 6 18, -6 16 C-18 14, -20 2, -16 -6Z" fill="#ff6b8b" opacity="0.7"/>
+              <path d="M-8 -4 C-3 -12, 8 -10, 9 -2 C10 6, 0 10, -6 6 C-10 3, -10 -1, -8 -4Z" fill="#800926"/>
+            </g>
+            <!-- Rosa derecha -->
+            <g transform="translate(136, 98) rotate(18)">
+              <circle r="26" fill="url(#roseGrad2)"/>
+              <path d="M-16 -6 C-8 -20, 12 -20, 16 -6 C20 8, 6 18, -6 16 C-18 14, -20 2, -16 -6Z" fill="#ff6b8b" opacity="0.7"/>
+              <path d="M-8 -4 C-3 -12, 8 -10, 9 -2 C10 6, 0 10, -6 6 C-10 3, -10 -1, -8 -4Z" fill="#800926"/>
+            </g>
+            <!-- Rosa central reina -->
+            <g transform="translate(100, 76)">
+              <circle r="34" fill="url(#roseGrad1)"/>
+              <path d="M-24 -8 C-14 -28, 16 -28, 24 -8 C28 10, 12 25, -8 23 C-24 20, -28 4, -24 -8Z" fill="#ff4d79"/>
+              <path d="M-15 -6 C-8 -19, 10 -19, 15 -6 C18 6, 7 16, -5 14 C-15 12, -18 2, -15 -6Z" fill="#ff8fa3"/>
+              <path d="M-7 -3 C-2 -10, 7 -9, 8 -1 C9 5, 0 9, -5 5 C-8 2, -9 0, -7 -3Z" fill="#700720"/>
+            </g>
+            <!-- Lazo dorado -->
+            <path d="M84 164 Q100 174 116 164" stroke="url(#goldLeaf)" stroke-width="5" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-champagne-300/10 border border-champagne-300/30 text-champagne-300 text-xs sm:text-sm tracking-widest uppercase mb-5">
+          <span>✨ Hoy celebramos tu vida ✨</span>
+        </div>
+
+        <h1 class="font-script text-6xl sm:text-7xl md:text-8xl text-gold-gradient leading-tight mb-4 drop-shadow-[0_6px_24px_rgba(243,208,138,0.25)]">
+          ¡Feliz Cumpleaños, <span id="hero-her-name">Mi Amor</span>!
+        </h1>
+
+        <p class="font-serif italic text-xl sm:text-2xl md:text-3xl text-rosepetal-300 max-w-2xl mx-auto leading-relaxed mb-8">
+          “En un universo lleno de estrellas, tú sigues siendo la luz más hermosa que ilumina cada uno de mis días.”
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-4">
+          <a href="#rosas"
+             class="px-7 py-3.5 rounded-full bg-gradient-to-r from-rosepetal-600 to-rosepetal-500 hover:from-rosepetal-500 hover:to-rosepetal-400 text-white font-semibold shadow-lg shadow-rosepetal-500/30 transition transform hover:-translate-y-0.5">
+            🌹 Descubrir tu Ramo
+          </a>
+          <a href="#recuerdos"
+             class="px-7 py-3.5 rounded-full velvet-glass text-champagne-200 hover:text-white border border-champagne-300/40 font-semibold transition transform hover:-translate-y-0.5">
+            📸 Nuestros Recuerdos
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. JARDÍN INTERACTIVO: UN RAMO DE ROSAS PARA TI                     -->
+    <!-- =================================================================== -->
+    <section id="rosas" class="reveal-section max-w-6xl mx-auto px-4 py-16 sm:py-24">
+      <div class="text-center mb-12">
+        <span class="text-champagne-300 text-xs sm:text-sm uppercase tracking-[0.25em]">6 Pétalos de Amor</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-gold-gradient mt-2 mb-4">
+          Un Ramo de Rosas para Ti
+        </h2>
+        <p class="text-rosepetal-300/90 max-w-xl mx-auto text-sm sm:text-base">
+          Cada rosa guarda una de las infinitas razones por las que me enamoro más de ti cada día. Toca cada una para abrir su mensaje.
+        </p>
+      </div>
+
+      <div id="roses-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Generado dinámicamente por JS -->
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. GALERÍA POLAROID 3D: NUESTROS MOMENTOS FAVORITOS                 -->
+    <!-- =================================================================== -->
+    <section id="recuerdos" class="reveal-section max-w-6xl mx-auto px-4 py-16 sm:py-24">
+      <div class="text-center mb-10">
+        <span class="text-champagne-300 text-xs sm:text-sm uppercase tracking-[0.25em]">Instantes Eternos</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-gold-gradient mt-2 mb-4">
+          Nuestros Momentos Favoritos
+        </h2>
+        <p class="text-rosepetal-300/90 max-w-2xl mx-auto text-sm sm:text-base mb-6">
+          Cada fotografía a tu lado es un tesoro que guardo en el alma. Haz clic en cualquier Polaroid para verla en grande.
+        </p>
+
+        <!-- Botón discreto para agregar más recuerdos sin reemplazar las 5 principales -->
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <input type="file" id="extra-photo-input" accept="image/*" multiple class="hidden" onchange="handleAddExtraPhotos(event)" />
+          <input type="file" id="single-photo-input" accept="image/*" class="hidden" onchange="handleSinglePhoto(event)" />
+
+          <button onclick="document.getElementById('extra-photo-input').click()"
+            class="px-5 py-2.5 rounded-full velvet-glass hover:bg-champagne-300/20 text-champagne-200 border border-champagne-300/40 font-medium text-xs sm:text-sm shadow-md transition flex items-center gap-2">
+            <span>✨</span>
+            <span>+ Agregar más recuerdos</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Contenedor de Polaroids 3D -->
+      <div id="polaroid-gallery" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10 items-start pt-4">
+        <!-- Generado dinámicamente por JS -->
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. CARTA DE AMOR CON EFECTO MÁQUINA DE ESCRIBIR Y PERSONALIZACIÓN   -->
+    <!-- =================================================================== -->
+    <section id="carta" class="reveal-section max-w-4xl mx-auto px-4 py-16 sm:py-24">
+      <div class="velvet-glass gold-border-glow rounded-3xl p-6 sm:p-12 relative overflow-hidden">
+        <!-- Decoración floral superior -->
+        <div class="flex items-center justify-between border-b border-champagne-300/20 pb-5 mb-8">
+          <div>
+            <p class="text-xs uppercase tracking-[0.25em] text-champagne-300/80">Desde lo más profundo de mi corazón</p>
+            <h2 class="font-script text-4xl sm:text-5xl text-gold-gradient mt-1">Una Carta para Ti</h2>
+          </div>
+          <button onclick="togglePersonalizeModal(true)"
+            class="px-4 py-2 rounded-full bg-white/5 hover:bg-white/15 border border-champagne-300/35 text-champagne-200 text-xs sm:text-sm transition flex items-center gap-1.5">
+            <span>✏️</span>
+            <span class="hidden sm:inline">Personalizar nombres y carta</span>
+            <span class="sm:hidden">Editar</span>
+          </button>
+        </div>
+
+        <!-- Cuerpo de la carta con efecto máquina de escribir -->
+        <div class="space-y-5 font-serif text-lg sm:text-xl leading-relaxed text-rosepetal-100/95">
+          <p class="text-champagne-300 italic text-xl sm:text-2xl">
+            Querida <span id="letter-her-name" class="font-semibold underline decoration-champagne-300/40">Mi Amor</span>,
+          </p>
+
+          <div id="typewriter-letter" class="min-h-[180px] whitespace-pre-line text-rose-50/95"></div>
+
+          <div class="pt-6 border-t border-champagne-300/15 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <p class="text-sm text-champagne-300/80 italic">Con todo mi amor, hoy y siempre,</p>
+              <p id="letter-his-name" class="font-script text-3xl sm:text-4xl text-gold-gradient mt-1">Tu Enamorado ❤️</p>
+            </div>
+            <button onclick="replayTypewriter()"
+              class="self-start sm:self-auto text-xs px-4 py-2 rounded-full border border-champagne-300/30 text-champagne-300 hover:bg-champagne-300/10 transition">
+              ✨ Volver a leer animación
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 7. PASTEL DE CUMPLEAÑOS INTERACTIVO: "PIDE UN DESEO, MI AMOR"       -->
+    <!-- =================================================================== -->
+    <section id="pastel" class="reveal-section max-w-4xl mx-auto px-4 py-16 sm:py-24 text-center">
+      <div class="velvet-glass rounded-3xl p-8 sm:p-14 border border-champagne-300/35 relative overflow-hidden">
+        <span class="text-champagne-300 text-xs sm:text-sm uppercase tracking-[0.25em]">El Momento Más Especial</span>
+        <h2 class="font-script text-5xl sm:text-6xl text-gold-gradient mt-2 mb-3">
+          Pide un Deseo, Mi Amor
+        </h2>
+        <p id="cake-subtitle" class="text-rosepetal-300 max-w-lg mx-auto text-sm sm:text-base mb-8">
+          Cierra los ojos, pide tu deseo más bonito de cumpleaños y presiona el botón para soplar las velitas.
+        </p>
+
+        <!-- Pastel de 3 Pisos Decorado con Rosas y Velas Encendidas (SVG) -->
+        <div class="relative mx-auto w-full max-w-sm my-4 select-none">
+          <svg id="birthday-cake-svg" viewBox="0 0 360 320" class="w-full h-auto drop-shadow-[0_20px_35px_rgba(0,0,0,0.7)]">
+            <defs>
+              <linearGradient id="cakeTier1" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#59122d"/>
+                <stop offset="50%" stop-color="#8a1c46"/>
+                <stop offset="100%" stop-color="#470d23"/>
+              </linearGradient>
+              <linearGradient id="cakeTier2" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#75173b"/>
+                <stop offset="50%" stop-color="#a82456"/>
+                <stop offset="100%" stop-color="#5c102d"/>
+              </linearGradient>
+              <linearGradient id="cakeTier3" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#961e4c"/>
+                <stop offset="50%" stop-color="#c9306b"/>
+                <stop offset="100%" stop-color="#75153a"/>
+              </linearGradient>
+              <linearGradient id="goldPlate" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#b88328"/>
+                <stop offset="50%" stop-color="#fae5b0"/>
+                <stop offset="100%" stop-color="#b88328"/>
+              </linearGradient>
+              <radialGradient id="flameGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#fff7cc"/>
+                <stop offset="55%" stop-color="#ffbe3d"/>
+                <stop offset="100%" stop-color="#ff4d00" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <!-- Plato Dorado -->
+            <ellipse cx="180" cy="292" rx="155" ry="16" fill="url(#goldPlate)"/>
+            <ellipse cx="180" cy="288" rx="145" ry="12" fill="#f3d08a"/>
+
+            <!-- Piso Inferior -->
+            <rect x="65" y="218" width="230" height="70" rx="14" fill="url(#cakeTier1)" stroke="#f3d08a" stroke-width="1.5"/>
+            <path d="M65 232 Q93 248 122 232 T180 232 T238 232 T295 232" fill="none" stroke="#fce5b0" stroke-width="3.5" stroke-linecap="round"/>
+            <!-- Perlas doradas base -->
+            <g fill="#f3d08a">
+              <circle cx="80" cy="284" r="4"/><circle cx="105" cy="284" r="4"/><circle cx="130" cy="284" r="4"/>
+              <circle cx="155" cy="284" r="4"/><circle cx="180" cy="284" r="4"/><circle cx="205" cy="284" r="4"/>
+              <circle cx="230" cy="284" r="4"/><circle cx="255" cy="284" r="4"/><circle cx="280" cy="284" r="4"/>
+            </g>
+
+            <!-- Piso Medio -->
+            <rect x="95" y="156" width="170" height="62" rx="12" fill="url(#cakeTier2)" stroke="#f3d08a" stroke-width="1.5"/>
+            <path d="M95 168 Q123 182 151 168 T208 168 T265 168" fill="none" stroke="#ff8fa3" stroke-width="3.5" stroke-linecap="round"/>
+
+            <!-- Piso Superior -->
+            <rect x="125" y="102" width="110" height="54" rx="10" fill="url(#cakeTier3)" stroke="#f3d08a" stroke-width="1.5"/>
+            <path d="M125 112 Q152 124 180 112 T235 112" fill="none" stroke="#fff0f3" stroke-width="3" stroke-linecap="round"/>
+
+            <!-- Rositas decorativas en el pastel -->
+            <g transform="translate(180, 218)">
+              <circle r="10" fill="#ff4d79"/><circle r="5" fill="#ffb3c1"/>
+            </g>
+            <g transform="translate(115, 218)">
+              <circle r="8" fill="#ff4d79"/><circle r="4" fill="#ffb3c1"/>
+            </g>
+            <g transform="translate(245, 218)">
+              <circle r="8" fill="#ff4d79"/><circle r="4" fill="#ffb3c1"/>
+            </g>
+            <g transform="translate(180, 156)">
+              <circle r="9" fill="#ff4d79"/><circle r="4.5" fill="#ffb3c1"/>
+            </g>
+
+            <!-- 3 Velas Elegantes -->
+            <!-- Vela Izquierda -->
+            <rect x="144" y="64" width="10" height="38" rx="3" fill="#fff5e4" stroke="#f3d08a" stroke-width="1"/>
+            <path d="M144 74 L154 78 M144 86 L154 90" stroke="#ff4d79" stroke-width="2"/>
+            <line x1="149" y1="64" x2="149" y2="57" stroke="#333" stroke-width="2"/>
+
+            <!-- Vela Central -->
+            <rect x="175" y="56" width="10" height="46" rx="3" fill="#fff5e4" stroke="#f3d08a" stroke-width="1"/>
+            <path d="M175 68 L185 72 M175 82 L185 86" stroke="#ff4d79" stroke-width="2"/>
+            <line x1="180" y1="56" x2="180" y2="49" stroke="#333" stroke-width="2"/>
+
+            <!-- Vela Derecha -->
+            <rect x="206" y="64" width="10" height="38" rx="3" fill="#fff5e4" stroke="#f3d08a" stroke-width="1"/>
+            <path d="M206 74 L216 78 M206 86 L216 90" stroke="#ff4d79" stroke-width="2"/>
+            <line x1="211" y1="64" x2="211" y2="57" stroke="#333" stroke-width="2"/>
+
+            <!-- Grupo de Llamas Encendidas -->
+            <g id="candles-flames">
+              <!-- Llama 1 -->
+              <g transform="translate(149, 46)">
+                <circle r="16" fill="url(#flameGlow)"/>
+                <path class="flame-anim" d="M0 -12 C6 -4, 6 6, 0 10 C-6 6, -6 -4, 0 -12Z" fill="#ffae00"/>
+                <path class="flame-anim" d="M0 -7 C3 -2, 3 4, 0 7 C-3 4, -3 -2, 0 -7Z" fill="#fff9d6"/>
+              </g>
+              <!-- Llama 2 -->
+              <g transform="translate(180, 38)">
+                <circle r="18" fill="url(#flameGlow)"/>
+                <path class="flame-anim" d="M0 -14 C7 -5, 7 7, 0 11 C-7 7, -7 -5, 0 -14Z" fill="#ffae00"/>
+                <path class="flame-anim" d="M0 -8 C3.5 -2, 3.5 5, 0 8 C-3.5 5, -3.5 -2, 0 -8Z" fill="#fff9d6"/>
+              </g>
+              <!-- Llama 3 -->
+              <g transform="translate(211, 46)">
+                <circle r="16" fill="url(#flameGlow)"/>
+                <path class="flame-anim" d="M0 -12 C6 -4, 6 6, 0 10 C-6 6, -6 -4, 0 -12Z" fill="#ffae00"/>
+                <path class="flame-anim" d="M0 -7 C3 -2, 3 4, 0 7 C-3 4, -3 -2, 0 -7Z" fill="#fff9d6"/>
+              </g>
+            </g>
+
+            <!-- Grupo de Humo al Apagar -->
+            <g id="candles-smoke" class="hidden">
+              <circle cx="149" cy="48" r="5" fill="#e2e8f0" class="smoke-anim"/>
+              <circle cx="180" cy="40" r="6" fill="#e2e8f0" class="smoke-anim"/>
+              <circle cx="211" cy="48" r="5" fill="#e2e8f0" class="smoke-anim"/>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Mensaje Celebratorio oculto hasta soplar -->
+        <div id="wish-celebration-banner" class="hidden my-6 p-6 rounded-2xl bg-gradient-to-r from-rosepetal-600/30 via-champagne-400/20 to-rosepetal-600/30 border border-champagne-300/50">
+          <h3 class="font-script text-4xl sm:text-5xl text-gold-gradient mb-2">
+            ¡Feliz Cumpleaños, <span id="wish-her-name">Mi Amor</span>! 🎆
+          </h3>
+          <p class="font-serif italic text-lg sm:text-xl text-white">
+            Que todos tus deseos se cumplan a mi lado. Te amo hoy, mañana y siempre. ❤️
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-4 mt-4">
+          <button id="blow-candles-btn" onclick="blowOutCandles()"
+            class="px-8 py-4 rounded-full bg-gradient-to-r from-rosepetal-600 via-rosepetal-500 to-champagne-500 hover:scale-105 text-white font-bold text-base sm:text-lg shadow-[0_10px_35px_rgba(255,77,121,0.45)] transition-all flex items-center gap-2">
+            <span>🎂</span>
+            <span>Soplar las Velitas</span>
+          </button>
+
+          <button id="relight-candles-btn" onclick="relightCandles()"
+            class="hidden px-6 py-3 rounded-full velvet-glass text-champagne-300 border border-champagne-300/40 text-sm hover:bg-white/10 transition">
+            🕯️ Volver a encender velitas
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pie de Página Romántico -->
+    <footer class="text-center py-12 px-4 border-t border-champagne-300/15 text-champagne-200/70 text-sm">
+      <p class="font-script text-3xl text-gold-gradient mb-2">Hecho con todo mi amor para ti 🌹</p>
+      <p>Cada día a tu lado es mi regalo favorito.</p>
+    </footer>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 3. REPRODUCTOR FLOTANTE DE MÚSICA (DISCO DE VINILO GIRATORIO)         -->
+  <!-- ===================================================================== -->
+  <div id="music-player-widget" class="fixed bottom-4 right-4 z-40 flex items-center gap-3 p-2.5 sm:p-3 rounded-full velvet-glass border border-champagne-300/45 shadow-[0_12px_40px_rgba(0,0,0,0.8)] max-w-[94vw]">
+    <!-- Disco de Vinilo Giratorio -->
+    <button onclick="toggleMusicPlay()" aria-label="Reproducir o pausar música"
+      class="relative w-12 h-12 sm:w-14 sm:h-14 rounded-full flex-shrink-0 focus:outline-none group">
+      <div id="vinyl-disc" class="w-full h-full rounded-full vinyl-spin vinyl-paused bg-[radial-gradient(circle,#111_28%,#292929_30%,#121212_45%,#262626_60%,#0d0d0d_100%)] border-2 border-champagne-300/60 flex items-center justify-center shadow-inner">
+        <!-- Etiqueta central rosa y dorada -->
+        <div class="w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-gradient-to-tr from-rosepetal-600 to-champagne-300 flex items-center justify-center">
+          <div class="w-1.5 h-1.5 rounded-full bg-burgundy-950"></div>
+        </div>
+      </div>
+      <!-- Icono Play/Pause superpuesto -->
+      <span id="play-status-badge" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-rosepetal-500 text-white text-[10px] flex items-center justify-center shadow">
+        ▶
+      </span>
+    </button>
+
+    <!-- Información de pista y controles -->
+    <div class="pr-2 min-w-0">
+      <p id="track-title" class="text-xs sm:text-sm font-semibold text-champagne-200 truncate max-w-[155px] sm:max-w-[205px]">
+        Cumpleaños Feliz - Happy Birthday
+      </p>
+      <div class="flex items-center gap-2 mt-1">
+        <button onclick="toggleMusicPlay()" id="play-text-btn"
+          class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-rosepetal-500/30 hover:bg-rosepetal-500/50 text-rosepetal-200 transition">
+          Reproducir
+        </button>
+
+        <input type="file" id="custom-audio-input" accept="audio/*,video/*" class="hidden" onchange="handleCustomAudioUpload(event)" />
+        <button onclick="document.getElementById('custom-audio-input').click()"
+          class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-champagne-300/20 hover:bg-champagne-300/35 text-champagne-200 border border-champagne-300/30 transition whitespace-nowrap">
+          🎵 Cambiar canción
+        </button>
+      </div>
+    </div>
+
+    <!-- Elemento HTML5 Audio configurado directamente con la canción adjunta -->
+    <audio id="user-custom-audio" src="Cumpleaños Feliz - Happy Birthday To You - (Original Version).mp3" loop preload="auto"></audio>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL LIGHTBOX PARA VER RECUERDO AMPLIADO                             -->
+  <!-- ===================================================================== -->
+  <div id="lightbox-modal" onclick="closeLightbox(event)" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md">
+    <div class="relative max-w-2xl w-full polaroid-card rounded-2xl p-4 sm:p-6 text-center" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" class="absolute -top-3 -right-3 w-9 h-9 rounded-full bg-rosepetal-600 text-white font-bold shadow-lg hover:bg-rosepetal-500 transition">
+        ✕
+      </button>
+      <div class="w-full max-h-[65vh] overflow-hidden rounded-xl bg-burgundy-900 flex items-center justify-center">
+        <img id="lightbox-img" src="" alt="Recuerdo especial" style="object-position: center 20%;" class="w-full h-auto max-h-[65vh] object-contain" />
+      </div>
+      <h3 id="lightbox-title" class="font-script text-3xl sm:text-4xl text-burgundy-800 mt-4"></h3>
+      <p id="lightbox-caption" class="font-serif italic text-burgundy-700 text-base sm:text-lg mt-1"></p>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL DE PERSONALIZACIÓN DE NOMBRES Y CARTA                           -->
+  <!-- ===================================================================== -->
+  <div id="personalize-modal" onclick="togglePersonalizeModal(false)" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+    <div class="velvet-glass rounded-3xl max-w-lg w-full p-6 sm:p-8 border border-champagne-300/40" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between mb-5">
+        <h3 class="font-serif text-2xl font-bold text-gold-gradient">Personalizar Dedicatoria ✨</h3>
+        <button onclick="togglePersonalizeModal(false)" class="text-champagne-300 hover:text-white text-xl">✕</button>
+      </div>
+
+      <div class="space-y-4 text-sm">
+        <div>
+          <label class="block text-champagne-200 mb-1">Nombre de tu enamorada:</label>
+          <input type="text" id="input-her-name" value="Mi Amor"
+            class="w-full px-4 py-2.5 rounded-xl bg-burgundy-950/90 border border-champagne-300/30 text-white focus:outline-none focus:border-rosepetal-400" />
+        </div>
+        <div>
+          <label class="block text-champagne-200 mb-1">Tu nombre o firma:</label>
+          <input type="text" id="input-his-name" value="Tu Enamorado ❤️"
+            class="w-full px-4 py-2.5 rounded-xl bg-burgundy-950/90 border border-champagne-300/30 text-white focus:outline-none focus:border-rosepetal-400" />
+        </div>
+        <div>
+          <label class="block text-champagne-200 mb-1">Mensaje de la carta:</label>
+          <textarea id="input-letter-body" rows="6"
+            class="w-full px-4 py-2.5 rounded-xl bg-burgundy-950/90 border border-champagne-300/30 text-white focus:outline-none focus:border-rosepetal-400 leading-relaxed"></textarea>
+        </div>
+      </div>
+
+      <div class="flex justify-end gap-3 mt-6">
+        <button onclick="togglePersonalizeModal(false)"
+          class="px-5 py-2.5 rounded-full border border-champagne-300/30 text-champagne-200 hover:bg-white/5 text-sm">
+          Cancelar
+        </button>
+        <button onclick="savePersonalization()"
+          class="px-6 py-2.5 rounded-full bg-gradient-to-r from-rosepetal-600 to-champagne-500 text-white font-semibold text-sm shadow-lg">
+          Guardar Cambios 🌹
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT INTEGRADO: MOTOR VISUAL, AUDIO SINTETIZADO E INTERACCIÓN   -->
+  <!-- ===================================================================== -->
+  <script>
+    /* -----------------------------------------------------------------------
+       1. DATOS INICIALES (ROSAS, RECUERDOS Y CARTA ROMÁNTICA)
+    ----------------------------------------------------------------------- */
+    const rosesReasons = [
+      {
+        title: "Tu sonrisa radiante",
+        subtitle: "Mi luz favorita cada día",
+        message: "Porque basta una sola sonrisa tuya para iluminar hasta el día más gris y recordarme lo afortunado que soy de tenerte.",
+        color: "#ff4d79"
+      },
+      {
+        title: "Tu ternura infinita",
+        subtitle: "El abrazo donde quiero vivir",
+        message: "Por la dulzura con la que me miras, me escuchas y haces que a tu lado el mundo entero se sienta en paz.",
+        color: "#e62e5c"
+      },
+      {
+        title: "Nuestra complicidad",
+        subtitle: "Risas que nunca terminan",
+        message: "Porque contigo cualquier salida, paseo o instante sencillo se convierte en mi recuerdo favorito.",
+        color: "#ff7597"
+      },
+      {
+        title: "Tu corazón tan noble",
+        subtitle: "Admiración profunda",
+        message: "Admiro tu fuerza, tu sensibilidad y la forma tan bonita en la que entregas amor a quienes te rodean.",
+        color: "#c9184a"
+      },
+      {
+        title: "Cada beso contigo",
+        subtitle: "Instantes que detienen el tiempo",
+        message: "Porque cada beso tuyo sigue provocando las mismas mariposas que el primer día.",
+        color: "#ff3366"
+      },
+      {
+        title: "Nuestro futuro juntos",
+        subtitle: "Todos los cumpleaños por venir",
+        message: "Por todos los sueños que vamos a cumplir de la mano y todos los años que quiero seguir celebrando a tu lado.",
+        color: "#d92654"
+      }
+    ];
+
+    // Las 5 fotografías reales adjuntas incorporadas directamente con sus títulos y dedicatorias
+    const memoriesData = [
+      {
+        file: "images/recuerdo-1.webp",
+        title: "Nuestra primera locura",
+        caption: "Entre risas y momentos espontáneos, contigo todo es más bonito.",
+        rotate: "-2deg",
+        fallbackLabel: "Nuestra primera locura"
+      },
+      {
+        file: "images/recuerdo-2.webp",
+        title: "Mi lugar favorito",
+        caption: "No hay abrazo que se compare con estar cerquita de ti.",
+        rotate: "1.8deg",
+        fallbackLabel: "Mi lugar favorito"
+      },
+      {
+        file: "images/recuerdo-3.webp",
+        title: "Un beso para siempre",
+        caption: "Hay instantes que quisiera guardar y repetir una y mil veces.",
+        rotate: "-1.5deg",
+        fallbackLabel: "Un beso para siempre"
+      },
+      {
+        file: "images/recuerdo-4.webp",
+        title: "Tu lado más divertido",
+        caption: "Amo tus ocurrencias, tus gestos y esa forma única de hacerme sonreír.",
+        rotate: "2.2deg",
+        fallbackLabel: "Tu lado más divertido"
+      },
+      {
+        file: "images/recuerdo-5.webp",
+        title: "Caminando juntos",
+        caption: "Mi plan favorito siempre será compartir el camino contigo.",
+        rotate: "-1.2deg",
+        fallbackLabel: "Caminando juntos"
+      }
+    ];
+
+    let currentLetterText = `Hoy el cielo brilla de una manera especial porque celebramos el día en que llegaste al mundo para llenarlo de luz, dulzura y alegría.
+
+Desde que estás en mi vida, cada día tiene un motivo más bonito para sonreír. Amo tu forma de ser, tu ternura, tus abrazos que lo curan todo y esa magia única con la que haces que cualquier momento a tu lado sea inolvidable.
+
+En este nuevo año de vida deseo que la felicidad te abrace siempre, que cumplas cada sueño que guarda tu corazón y que me permitas seguir caminando de tu mano, celebrando muchos cumpleaños más juntos.`;
+
+    let activeSinglePhotoIndex = 0;
+
+    /* -----------------------------------------------------------------------
+       2. SISTEMA DE NOTIFICACIONES (TOAST) SIN ALERT()
+    ----------------------------------------------------------------------- */
+    function showToast(message) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'velvet-glass px-5 py-3 rounded-full text-xs sm:text-sm text-champagne-200 border border-champagne-300/45 shadow-xl transition-all duration-500 opacity-0 -translate-y-2 text-center';
+      toast.textContent = message;
+      container.appendChild(toast);
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('opacity-0', '-translate-y-2');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', '-translate-y-2');
+        setTimeout(() => toast.remove(), 500);
+      }, 3400);
+    }
+
+    /* -----------------------------------------------------------------------
+       3. GENERADOR DE PLACEHOLDER ARTÍSTICO CON ROSAS EN SVG DATA URI
+    ----------------------------------------------------------------------- */
+    function createRosePlaceholderSVG(label) {
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+          <defs>
+            <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+              <stop offset="0%" stop-color="#3d0d20"/>
+              <stop offset="100%" stop-color="#17050c"/>
+            </radialGradient>
+            <radialGradient id="rose" cx="40%" cy="35%" r="65%">
+              <stop offset="0%" stop-color="#ff9eb5"/>
+              <stop offset="50%" stop-color="#ff3366"/>
+              <stop offset="100%" stop-color="#7a0924"/>
+            </radialGradient>
+          </defs>
+          <rect width="600" height="600" fill="url(#bg)"/>
+          <circle cx="300" cy="245" r="115" fill="none" stroke="#f3d08a" stroke-opacity="0.3" stroke-width="2" stroke-dasharray="6 6"/>
+          <g transform="translate(300, 240)">
+            <path d="M-55 30 C-95 20 -100 -15 -70 -30 C-48 -15 -42 10 -55 30Z" fill="#2d6a4f"/>
+            <path d="M55 30 C95 20 100 -15 70 -30 C48 -15 42 10 55 30Z" fill="#2d6a4f"/>
+            <circle r="62" fill="url(#rose)"/>
+            <path d="M-40 -14 C-22 -48, 28 -48, 40 -14 C48 18, 20 42, -14 38 C-42 34, -48 6, -40 -14Z" fill="#ff6b8b" opacity="0.75"/>
+            <path d="M-18 -8 C-6 -26, 18 -24, 20 -4 C22 14, 0 24, -14 14 C-22 8, -22 -2, -18 -8Z" fill="#700720"/>
+          </g>
+          <text x="300" y="405" text-anchor="middle" fill="#f3d08a" font-family="Georgia, serif" font-size="24" font-style="italic">${label}</text>
+          <text x="300" y="445" text-anchor="middle" fill="#ffb3c1" font-family="sans-serif" font-size="16">Toca "Cambiar foto" para poner nuestra imagen</text>
+        </svg>
+      `;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    /* -----------------------------------------------------------------------
+       4. RENDERIZADO DE ROSAS INTERACTIVAS Y GALERÍA POLAROID 3D
+    ----------------------------------------------------------------------- */
+    function renderRosesGrid() {
+      const grid = document.getElementById('roses-grid');
+      grid.innerHTML = rosesReasons.map((rose, index) => `
+        <div onclick="toggleRoseCard(${index})" role="button" tabindex="0"
+          class="rose-card velvet-glass rounded-3xl p-6 cursor-pointer transition-all duration-500 hover:-translate-y-1.5 hover:border-rosepetal-400/60 group relative overflow-hidden">
+          
+          <div class="flex items-center gap-4">
+            <div class="rose-icon-wrap w-16 h-16 rounded-2xl bg-burgundy-950/80 border border-champagne-300/25 flex items-center justify-center flex-shrink-0 transition-transform duration-500 group-hover:scale-110 group-hover:rotate-6">
+              <svg class="w-11 h-11" viewBox="0 0 100 100" fill="none">
+                <path d="M30 72C16 68 14 55 24 48C33 53 36 62 30 72Z" fill="#2d6a4f"/>
+                <path d="M70 72C84 68 86 55 76 48C67 53 64 62 70 72Z" fill="#40916c"/>
+                <circle cx="50" cy="46" r="26" fill="${rose.color}"/>
+                <path d="M34 38C30 50 38 62 50 63C62 62 70 50 66 38C60 28 40 28 34 38Z" fill="#ff8fa3" opacity="0.75"/>
+                <path d="M50 34C44 34 41 40 44 46C47 51 54 51 56 46C59 40 56 34 50 34Z" fill="#700720"/>
+              </svg>
+            </div>
+            <div>
+              <span class="text-[11px] uppercase tracking-widest text-champagne-300/75">Rosa #${index + 1}</span>
+              <h3 class="font-serif text-xl font-semibold text-white group-hover:text-champagne-200 transition">${rose.title}</h3>
+              <p class="text-xs text-rosepetal-300">${rose.subtitle}</p>
+            </div>
+          </div>
+
+          <div id="rose-msg-${index}" class="mt-4 pt-4 border-t border-champagne-300/15 text-sm text-rose-100/90 leading-relaxed hidden">
+            “${rose.message}”
+          </div>
+
+          <div class="mt-3 text-right">
+            <span id="rose-hint-${index}" class="text-[11px] text-champagne-300/80 group-hover:text-rosepetal-300 transition">
+              Tocar para abrir pétalos ✨
+            </span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleRoseCard(index) {
+      const msg = document.getElementById(`rose-msg-${index}`);
+      const hint = document.getElementById(`rose-hint-${index}`);
+      const isHidden = msg.classList.contains('hidden');
+
+      if (isHidden) {
+        msg.classList.remove('hidden');
+        hint.textContent = 'Rosa abierta 🌹';
+        spawnBurstParticles(window.innerWidth / 2, window.innerHeight / 2, 18);
+      } else {
+        msg.classList.add('hidden');
+        hint.textContent = 'Tocar para abrir pétalos ✨';
+      }
+    }
+
+    function renderPolaroidGallery() {
+      const gallery = document.getElementById('polaroid-gallery');
+      gallery.innerHTML = memoriesData.map((item, idx) => {
+        const fallbackUri = createRosePlaceholderSVG(item.fallbackLabel);
+        return `
+          <article
+            onmousemove="handlePolaroidTilt(event, this)"
+            onmouseleave="resetPolaroidTilt(this)"
+            style="transform: rotate(${item.rotate});"
+            class="polaroid-card rounded-2xl p-3.5 sm:p-4 pb-6 cursor-pointer relative group">
+            
+            <!-- Cinta adhesiva dorada decorativa -->
+            <div class="absolute -top-3 left-1/2 -translate-x-1/2 w-20 h-5 bg-champagne-300/75 backdrop-blur-sm rounded-sm shadow-sm rotate-1 pointer-events-none"></div>
+
+            <!-- Imagen del recuerdo con encuadre facial óptimo -->
+            <div onclick="openLightbox(${idx})" class="relative aspect-square w-full overflow-hidden rounded-xl bg-burgundy-950">
+              <img
+                id="memory-img-${idx}"
+                src="${encodeURI(item.file)}"
+                onerror="if(this.src !== '${fallbackUri}'){ this.src='${fallbackUri}'; }"
+                alt="${item.title}"
+                style="object-fit: cover; object-position: center 20%;"
+                class="w-full h-full transition-transform duration-700 group-hover:scale-105"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-between p-3">
+                <span class="text-white text-xs font-medium bg-black/50 px-2.5 py-1 rounded-full">🔍 Ver grande</span>
+              </div>
+            </div>
+
+            <!-- Pie de foto manuscrito -->
+            <div onclick="openLightbox(${idx})" class="mt-4 px-1 text-center">
+              <h3 class="font-script text-3xl text-burgundy-800 leading-none mb-1.5">${item.title}</h3>
+              <p class="font-serif italic text-xs sm:text-sm text-burgundy-700/90 leading-snug">
+                “${item.caption}”
+              </p>
+            </div>
+
+            <!-- Botón discreto para ajustar foto individual si se desea -->
+            <div class="mt-3 pt-2 border-t border-burgundy-800/10 flex justify-center">
+              <button onclick="triggerSinglePhotoUpload(event, ${idx})"
+                class="text-[11px] font-medium px-3 py-1 rounded-full bg-burgundy-800/10 hover:bg-rosepetal-500 hover:text-white text-burgundy-800 transition">
+                📷 Ajustar foto
+              </button>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function handlePolaroidTilt(e, card) {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const centerX = rect.width / 2;
+      const centerY = rect.height / 2;
+      const rotateX = ((y - centerY) / centerY) * -8;
+      const rotateY = ((x - centerX) / centerX) * 8;
+      card.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.03)`;
+    }
+
+    function resetPolaroidTilt(card) {
+      card.style.transform = '';
+    }
+
+    /* -----------------------------------------------------------------------
+       5. AGREGAR RECUERDOS EXTRA SIN REEMPLAZAR LAS 5 FOTOS PRINCIPALES
+    ----------------------------------------------------------------------- */
+    function handleAddExtraPhotos(event) {
+      const files = Array.from(event.target.files || []);
+      if (!files.length) return;
+
+      const tilts = ['-1.6deg', '1.9deg', '-2.1deg', '1.4deg'];
+      files.forEach((file, i) => {
+        const objectUrl = URL.createObjectURL(file);
+        memoriesData.push({
+          file: objectUrl,
+          title: `Recuerdo Especial #${memoriesData.length + 1}`,
+          caption: "Otro momento inolvidable guardado en nuestro corazón.",
+          rotate: tilts[i % tilts.length],
+          fallbackLabel: "Nuestro Recuerdo"
+        });
+      });
+
+      renderPolaroidGallery();
+      // Restaurar las URLs de objeto ya cargadas en render
+      memoriesData.forEach((item, idx) => {
+        if (item.file.startsWith('blob:')) {
+          const imgEl = document.getElementById(`memory-img-${idx}`);
+          if (imgEl) imgEl.src = item.file;
+        }
+      });
+
+      showToast(`📸 ¡Se agregaron ${files.length} recuerdo(s) extra a nuestra galería!`);
+      spawnBurstParticles(window.innerWidth / 2, window.innerHeight * 0.4, 30);
+      event.target.value = '';
+    }
+
+    function triggerSinglePhotoUpload(event, index) {
+      event.stopPropagation();
+      activeSinglePhotoIndex = index;
+      document.getElementById('single-photo-input').click();
+    }
+
+    function handleSinglePhoto(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      const objectUrl = URL.createObjectURL(file);
+      memoriesData[activeSinglePhotoIndex].file = objectUrl;
+      const imgEl = document.getElementById(`memory-img-${activeSinglePhotoIndex}`);
+      if (imgEl) imgEl.src = objectUrl;
+
+      showToast(`✨ Foto #${activeSinglePhotoIndex + 1} actualizada con éxito`);
+      event.target.value = '';
+    }
+
+    /* -----------------------------------------------------------------------
+       6. LIGHTBOX DE RECUERDOS
+    ----------------------------------------------------------------------- */
+    function openLightbox(index) {
+      const item = memoriesData[index];
+      const currentSrc = document.getElementById(`memory-img-${index}`).src;
+      document.getElementById('lightbox-img').src = currentSrc;
+      document.getElementById('lightbox-title').textContent = item.title;
+      document.getElementById('lightbox-caption').textContent = `“${item.caption}”`;
+
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeLightbox(event) {
+      if (event && event.target !== event.currentTarget) return;
+      const modal = document.getElementById('lightbox-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    /* -----------------------------------------------------------------------
+       7. CARTA DE AMOR: MÁQUINA DE ESCRIBIR Y PERSONALIZACIÓN
+    ----------------------------------------------------------------------- */
+    let typewriterTimer = null;
+
+    function startTypewriter(text) {
+      const container = document.getElementById('typewriter-letter');
+      if (typewriterTimer) clearInterval(typewriterTimer);
+      container.textContent = '';
+      let i = 0;
+
+      typewriterTimer = setInterval(() => {
+        if (i < text.length) {
+          container.textContent += text.charAt(i);
+          i++;
+        } else {
+          clearInterval(typewriterTimer);
+        }
+      }, 24);
+    }
+
+    function replayTypewriter() {
+      startTypewriter(currentLetterText);
+    }
+
+    function togglePersonalizeModal(show) {
+      const modal = document.getElementById('personalize-modal');
+      if (show) {
+        document.getElementById('input-letter-body').value = currentLetterText;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      } else {
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+    }
+
+    function savePersonalization() {
+      const herName = document.getElementById('input-her-name').value.trim() || 'Mi Amor';
+      const hisName = document.getElementById('input-his-name').value.trim() || 'Tu Enamorado ❤️';
+      const bodyText = document.getElementById('input-letter-body').value.trim() || currentLetterText;
+
+      document.getElementById('hero-her-name').textContent = herName;
+      document.getElementById('letter-her-name').textContent = herName;
+      document.getElementById('wish-her-name').textContent = herName;
+      document.getElementById('letter-his-name').textContent = hisName;
+
+      currentLetterText = bodyText;
+      togglePersonalizeModal(false);
+      startTypewriter(currentLetterText);
+      showToast('💌 Dedicatoria personalizada con amor');
+    }
+
+    /* -----------------------------------------------------------------------
+       8. REPRODUCTOR DE MÚSICA: AUDIO ADJUNTO POR DEFECTO + RESPALDO WEB AUDIO
+    ----------------------------------------------------------------------- */
+    let audioCtx = null;
+    let isPlaying = false;
+    let useSynthFallback = false;
+    let synthLoopTimeout = null;
+
+    // Melodía tradicional de "Feliz Cumpleaños a Ti" (notas en Hz y duración en segundos)
+    const happyBirthdayMelody = [
+      { f: 261.63, d: 0.35 }, { f: 261.63, d: 0.2 }, { f: 293.66, d: 0.55 }, { f: 261.63, d: 0.55 }, { f: 349.23, d: 0.55 }, { f: 329.63, d: 1.0 },
+      { f: 261.63, d: 0.35 }, { f: 261.63, d: 0.2 }, { f: 293.66, d: 0.55 }, { f: 261.63, d: 0.55 }, { f: 392.00, d: 0.55 }, { f: 349.23, d: 1.0 },
+      { f: 261.63, d: 0.35 }, { f: 261.63, d: 0.2 }, { f: 523.25, d: 0.55 }, { f: 440.00, d: 0.55 }, { f: 349.23, d: 0.55 }, { f: 329.63, d: 0.55 }, { f: 293.66, d: 0.9 },
+      { f: 466.16, d: 0.35 }, { f: 466.16, d: 0.2 }, { f: 440.00, d: 0.55 }, { f: 349.23, d: 0.55 }, { f: 392.00, d: 0.55 }, { f: 349.23, d: 1.1 }
+    ];
+
+    function playMusicBoxNote(freq, startTime, duration) {
+      if (!audioCtx) return;
+      const osc = audioCtx.createOscillator();
+      const harmonic = audioCtx.createOscillator();
+      const gain = audioCtx.createGain();
+
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, startTime);
+
+      // Armónico cálido estilo caja de música / celesta
+      harmonic.type = 'triangle';
+      harmonic.frequency.setValueAtTime(freq * 2, startTime);
+
+      const harmGain = audioCtx.createGain();
+      harmGain.gain.setValueAtTime(0.08, startTime);
+
+      gain.gain.setValueAtTime(0.0001, startTime);
+      gain.gain.exponentialRampToValueAtTime(0.22, startTime + 0.04);
+      gain.gain.exponentialRampToValueAtTime(0.0001, startTime + duration + 0.35);
+
+      osc.connect(gain);
+      harmonic.connect(harmGain);
+      harmGain.connect(gain);
+      gain.connect(audioCtx.destination);
+
+      osc.start(startTime);
+      harmonic.start(startTime);
+      osc.stop(startTime + duration + 0.4);
+      harmonic.stop(startTime + duration + 0.4);
+    }
+
+    function scheduleSynthMelody() {
+      if (!isPlaying || !useSynthFallback) return;
+      if (!audioCtx) {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      }
+      if (audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+
+      let now = audioCtx.currentTime + 0.08;
+      let totalTime = 0;
+
+      happyBirthdayMelody.forEach((note) => {
+        playMusicBoxNote(note.f, now + totalTime, note.d);
+        totalTime += note.d + 0.06;
+      });
+
+      synthLoopTimeout = setTimeout(() => {
+        if (isPlaying && useSynthFallback) {
+          scheduleSynthMelody();
+        }
+      }, (totalTime + 0.8) * 1000);
+    }
+
+    function updatePlayerUI(playing) {
+      const disc = document.getElementById('vinyl-disc');
+      const badge = document.getElementById('play-status-badge');
+      const btnText = document.getElementById('play-text-btn');
+
+      if (playing) {
+        disc.classList.remove('vinyl-paused');
+        badge.textContent = '❚❚';
+        btnText.textContent = 'Pausar';
+      } else {
+        disc.classList.add('vinyl-paused');
+        badge.textContent = '▶';
+        btnText.textContent = 'Reproducir';
+      }
+    }
+
+    function startMusic() {
+      isPlaying = true;
+      updatePlayerUI(true);
+      const audioEl = document.getElementById('user-custom-audio');
+
+      if (!useSynthFallback && audioEl && audioEl.getAttribute('src')) {
+        audioEl.play().catch(() => {
+          // Respaldo automático suave si el archivo no está disponible en el entorno
+          useSynthFallback = true;
+          document.getElementById('track-title').textContent = 'Feliz Cumpleaños (Caja Musical)';
+          scheduleSynthMelody();
+        });
+      } else {
+        scheduleSynthMelody();
+      }
+    }
+
+    function stopMusic() {
+      isPlaying = false;
+      updatePlayerUI(false);
+      if (synthLoopTimeout) clearTimeout(synthLoopTimeout);
+      const audioEl = document.getElementById('user-custom-audio');
+      if (audioEl) audioEl.pause();
+    }
+
+    function toggleMusicPlay() {
+      if (isPlaying) {
+        stopMusic();
+      } else {
+        startMusic();
+      }
+    }
+
+    function handleCustomAudioUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+
+      stopMusic();
+      useSynthFallback = false;
+
+      const audioEl = document.getElementById('user-custom-audio');
+      audioEl.src = URL.createObjectURL(file);
+      document.getElementById('track-title').textContent = file.name.replace(/\.[^/.]+$/, "");
+
+      startMusic();
+      showToast('🎶 ¡Sonando tu canción especial de Feliz Cumpleaños!');
+    }
+
+    /* -----------------------------------------------------------------------
+       9. APERTURA DEL SOBRE LACRADO
+    ----------------------------------------------------------------------- */
+    function openSurpriseEnvelope() {
+      const envelope = document.getElementById('velvet-envelope');
+      const overlay = document.getElementById('intro-overlay');
+      const main = document.getElementById('main-experience');
+
+      envelope.classList.add('envelope-opened');
+      spawnBurstParticles(window.innerWidth / 2, window.innerHeight / 2, 55);
+      startMusic();
+
+      setTimeout(() => {
+        overlay.style.opacity = '0';
+        overlay.style.transform = 'scale(1.06)';
+        main.classList.remove('opacity-0');
+
+        setTimeout(() => {
+          overlay.style.display = 'none';
+          startTypewriter(currentLetterText);
+        }, 950);
+      }, 650);
+    }
+
+    /* -----------------------------------------------------------------------
+       10. PASTEL INTERACTIVO: SOPLAR VELITAS Y FUEGOS ARTIFICIALES
+    ----------------------------------------------------------------------- */
+    function blowOutCandles() {
+      document.getElementById('candles-flames').classList.add('hidden');
+      document.getElementById('candles-smoke').classList.remove('hidden');
+      document.getElementById('blow-candles-btn').classList.add('hidden');
+      document.getElementById('relight-candles-btn').classList.remove('hidden');
+      document.getElementById('wish-celebration-banner').classList.remove('hidden');
+      document.getElementById('cake-subtitle').textContent = '¡Deseo pedido! Que el universo conspire para cumplirlo siempre.';
+
+      // Lanzar ráfagas de fuegos artificiales dorados y rosas
+      launchFireworksShow();
+      showToast('🎆 ¡Feliz Cumpleaños, Mi Amor! Pide tu deseo ✨');
+    }
+
+    function relightCandles() {
+      document.getElementById('candles-flames').classList.remove('hidden');
+      document.getElementById('candles-smoke').classList.add('hidden');
+      document.getElementById('blow-candles-btn').classList.remove('hidden');
+      document.getElementById('relight-candles-btn').classList.add('hidden');
+      document.getElementById('wish-celebration-banner').classList.add('hidden');
+      document.getElementById('cake-subtitle').textContent = 'Cierra los ojos, pide tu deseo más bonito de cumpleaños y presiona el botón para soplar las velitas.';
+    }
+
+    /* -----------------------------------------------------------------------
+       11. LIENZO <CANVAS> 3D: PÉTALOS DE ROSA, LUCIÉRNAGAS, ESTELA Y FUEGOS
+    ----------------------------------------------------------------------- */
+    const canvas = document.getElementById('magic-canvas');
+    const ctx = canvas.getContext('2d');
+
+    let width = (canvas.width = window.innerWidth);
+    let height = (canvas.height = window.innerHeight);
+
+    window.addEventListener('resize', () => {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    });
+
+    const petals = [];
+    const fireflies = [];
+    const sparkles = [];
+    const fireworks = [];
+
+    // Pétalos de rosa 3D suaves
+    class RosePetal {
+      constructor() {
+        this.reset(true);
+      }
+      reset(initial = false) {
+        this.x = Math.random() * width;
+        this.y = initial ? Math.random() * height : -30;
+        this.size = 8 + Math.random() * 11;
+        this.speedY = 0.7 + Math.random() * 1.3;
+        this.speedX = -0.5 + Math.random() * 1.0;
+        this.angle = Math.random() * Math.PI * 2;
+        this.spin = (Math.random() - 0.5) * 0.04;
+        this.flip = Math.random() * Math.PI;
+        this.flipSpeed = 0.02 + Math.random() * 0.03;
+        const palette = ['#ff4d79', '#d92654', '#ff7597', '#a61438', '#ff8fa3'];
+        this.color = palette[Math.floor(Math.random() * palette.length)];
+        this.opacity = 0.55 + Math.random() * 0.4;
+      }
+      update() {
+        this.y += this.speedY;
+        this.x += this.speedX + Math.sin(this.angle) * 0.45;
+        this.angle += this.spin;
+        this.flip += this.flipSpeed;
+        if (this.y > height + 30) this.reset(false);
+      }
+      draw() {
+        ctx.save();
+        ctx.translate(this.x, this.y);
+        ctx.rotate(this.angle);
+        ctx.scale(1, Math.max(0.25, Math.abs(Math.cos(this.flip))));
+        ctx.globalAlpha = this.opacity;
+        ctx.fillStyle = this.color;
+        ctx.beginPath();
+        ctx.moveTo(0, -this.size);
+        ctx.bezierCurveTo(this.size, -this.size * 0.5, this.size * 0.8, this.size, 0, this.size);
+        ctx.bezierCurveTo(-this.size * 0.8, this.size, -this.size, -this.size * 0.5, 0, -this.size);
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+
+    // Luciérnagas doradas flotantes
+    class Firefly {
+      constructor() {
+        this.x = Math.random() * width;
+        this.y = Math.random() * height;
+        this.r = 1.2 + Math.random() * 2.4;
+        this.vx = (Math.random() - 0.5) * 0.4;
+        this.vy = (Math.random() - 0.5) * 0.4;
+        this.phase = Math.random() * Math.PI * 2;
+      }
+      update() {
+        this.x += this.vx;
+        this.y += this.vy;
+        this.phase += 0.03;
+        if (this.x < 0) this.x = width;
+        if (this.x > width) this.x = 0;
+        if (this.y < 0) this.y = height;
+        if (this.y > height) this.y = 0;
+      }
+      draw() {
+        const alpha = 0.25 + (Math.sin(this.phase) + 1) * 0.35;
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(243, 208, 138, ${alpha})`;
+        ctx.shadowColor = '#f3d08a';
+        ctx.shadowBlur = 10;
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+
+    // Destellos mágicos al mover cursor / fuegos artificiales
+    class SparkleParticle {
+      constructor(x, y, vx, vy, color, size = 3, gravity = 0.03) {
+        this.x = x;
+        this.y = y;
+        this.vx = vx;
+        this.vy = vy;
+        this.color = color;
+        this.size = size;
+        this.gravity = gravity;
+        this.life = 1;
+        this.decay = 0.015 + Math.random() * 0.02;
+      }
+      update() {
+        this.x += this.vx;
+        this.y += this.vy;
+        this.vy += this.gravity;
+        this.life -= this.decay;
+      }
+      draw() {
+        if (this.life <= 0) return;
+        ctx.save();
+        ctx.globalAlpha = Math.max(0, this.life);
+        ctx.fillStyle = this.color;
+        ctx.shadowColor = this.color;
+        ctx.shadowBlur = 8;
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size * this.life, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+    }
+
+    function spawnBurstParticles(x, y, count = 25) {
+      const colors = ['#f3d08a', '#ff4d79', '#ff8fa3', '#fff3d6'];
+      for (let i = 0; i < count; i++) {
+        const angle = (Math.PI * 2 * i) / count + Math.random() * 0.3;
+        const speed = 1.5 + Math.random() * 4.5;
+        const color = colors[Math.floor(Math.random() * colors.length)];
+        fireworks.push(new SparkleParticle(x, y, Math.cos(angle) * speed, Math.sin(angle) * speed, color, 3.5, 0.05));
+      }
+    }
+
+    function launchFireworksShow() {
+      const positions = [
+        [width * 0.25, height * 0.3],
+        [width * 0.75, height * 0.28],
+        [width * 0.5, height * 0.22],
+        [width * 0.32, height * 0.45],
+        [width * 0.68, height * 0.42]
+      ];
+      positions.forEach((pos, idx) => {
+        setTimeout(() => spawnBurstParticles(pos[0], pos[1], 45), idx * 320);
+      });
+    }
+
+    // Estela mágica al mover cursor o tocar pantalla
+    function addCursorTrail(x, y) {
+      const colors = ['#f3d08a', '#ff8fa3', '#ffffff'];
+      for (let i = 0; i < 2; i++) {
+        sparkles.push(
+          new SparkleParticle(
+            x + (Math.random() - 0.5) * 8,
+            y + (Math.random() - 0.5) * 8,
+            (Math.random() - 0.5) * 0.9,
+            (Math.random() - 0.5) * 0.9 - 0.3,
+            colors[Math.floor(Math.random() * colors.length)],
+            2.4,
+            0.01
+          )
+        );
+      }
+    }
+
+    window.addEventListener('mousemove', (e) => addCursorTrail(e.clientX, e.clientY));
+    window.addEventListener('touchmove', (e) => {
+      if (e.touches && e.touches[0]) {
+        addCursorTrail(e.touches[0].clientX, e.touches[0].clientY);
+      }
+    }, { passive: true });
+
+    // Inicializar partículas ambientales
+    for (let i = 0; i < 34; i++) petals.push(new RosePetal());
+    for (let i = 0; i < 42; i++) fireflies.push(new Firefly());
+
+    function animateCanvas() {
+      ctx.clearRect(0, 0, width, height);
+
+      fireflies.forEach((f) => { f.update(); f.draw(); });
+      petals.forEach((p) => { p.update(); p.draw(); });
+
+      for (let i = sparkles.length - 1; i >= 0; i--) {
+        sparkles[i].update();
+        sparkles[i].draw();
+        if (sparkles[i].life <= 0) sparkles.splice(i, 1);
+      }
+
+      for (let i = fireworks.length - 1; i >= 0; i--) {
+        fireworks[i].update();
+        fireworks[i].draw();
+        if (fireworks[i].life <= 0) fireworks.splice(i, 1);
+      }
+
+      requestAnimationFrame(animateCanvas);
+    }
+
+    /* -----------------------------------------------------------------------
+       12. OBSERVADOR DE SCROLL E INICIALIZACIÓN EN WINDOW.ONLOAD
+    ----------------------------------------------------------------------- */
+    function initScrollReveal() {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('visible');
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      document.querySelectorAll('.reveal-section').forEach((sec) => observer.observe(sec));
+    }
+
+    window.onload = function () {
+      renderRosesGrid();
+      renderPolaroidGallery();
+      initScrollReveal();
+      animateCanvas();
+    };
+  </script>
+</body>
+</html>
